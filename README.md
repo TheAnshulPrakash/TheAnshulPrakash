@@ -2,7 +2,8 @@
 
 Dive deeper into my projects and skills. [My Portfolio Website](https://anshulprakash.tech/)
 
-<img width="1536" height="1024" alt="Kawaii Camouflage Animal Squad Prakash" src="https://github.com/user-attachments/assets/cfeeb994-66f7-45de-aae2-ab7527eb8d04" />
+<img width="1536" height="1024" alt="Kawaii Camouflage Animal Squad(1)" src="https://github.com/user-attachments/assets/c91e5fe1-2226-4355-82a2-0e303b61496a" />
+
 
 
 

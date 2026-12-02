@@ -1,4 +1,4 @@
-# hey, i'm anshul! :)
+# heya, i'm anshul! :)
 
 <p align="center">
   <img
@@ -60,6 +60,7 @@ if anything i've built has helped you or your organization, consider buying me a
   <img src="https://img.shields.io/badge/Cross--Platform-9B7EDE?style=flat-square&logoColor=white" alt="Cross-Platform" />
   <img src="https://img.shields.io/badge/Local_AI-41B3A3?style=flat-square&logoColor=white" alt="Local AI" />
   <img src="https://img.shields.io/badge/Inference_Optimization-E879A4?style=flat-square&logoColor=white" alt="Inference Optimization" />
+  <img src="https://img.shields.io/badge/Hobby-Electronics-00979D?style=flat-square&logo=arduino&logoColor=white" alt="Inference Optimization" />
   ➕
   A lot of <img src="https://img.shields.io/badge/Creativity-5F4CCB?style=flat-square&logoColor=white" alt="Creativity" />
 </p>
